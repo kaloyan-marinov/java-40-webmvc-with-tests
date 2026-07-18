@@ -18,7 +18,7 @@ For example:
 > Spring Boot dynamically
 > wires up beans and settings
 > and
-> applies them to your application context.
+> applies them to your «application context».
 
 
 # run the application from the command line with ... Maven
