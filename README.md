@@ -20,6 +20,15 @@ For example:
 > and
 > applies them to your «application context».
 
+# Compile the tests and run the via the `maven-surefire-plugin`:
+
+```shell
+$ mvn test
+
+# Run only one test class.
+$ mvn test \
+    -Dtest=HelloControllerIntegrationTest
+```
 
 # run the application from the command line with ... Maven
 
