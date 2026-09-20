@@ -16,9 +16,9 @@ public class TutorialAboutJava40Application {
 	}
 
 	/**
-	 * (this runs on startup.)
+	 * (This runs on startup.)
 	 * 
-	 * Retrieve all the beans
+	 * Retrieve (the names of) all the «bean definitions»
 	 * that were created by your application
 	 * or
 	 * that were automatically added by Spring Boot;
@@ -31,12 +31,12 @@ public class TutorialAboutJava40Application {
 	public CommandLineRunner commandLineRunner(ApplicationContext ctx) {
 
 		return args -> {
-			System.out.println("Let's inspect the beans provided by Spring Boot:");
+			System.out.println("Let's inspect all the «bean definitions» (registered in the «Spring IoC container»):");
 
-			String[] beanNames = ctx.getBeanDefinitionNames();
-			Arrays.sort(beanNames);
-			for (String beanName : beanNames) {
-				System.out.println(beanName);
+			String[] beanDefinitionNames = ctx.getBeanDefinitionNames();
+			Arrays.sort(beanDefinitionNames);
+			for (String beanDefinitionName : beanDefinitionNames) {
+				System.out.println(beanDefinitionName);
 			}
 		};
 
